@@ -2,9 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2500&pause=1200&color=2E86AB&center=true&vCenter=true&width=760&lines=Code.+Automate.+Analyze.;Full+Stack+Developer%2C+Automation+Builder%2C+Data+Analyst.;Currently+engaged+as+a+Full+Stack+Developer." alt="Typing animation" />
 
-Full stack developer, automation builder, and data analyst, all in one. Currently engaged as a Full Stack Developer, building products, automation, and the analytics layer on top of them. Open to full stack development, automation, and data or business analysis opportunities.
-
-<a href="mailto:ishworsubedinetwork@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" title="Email" height="45" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ishwor-subedi-55613632a/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" height="45" /></a>&nbsp;&nbsp;[](https://x.com/ishwoorr)&nbsp;&nbsp;<a href="https://i-subedi.com.np"><img src="https://api.iconify.design/mdi/web.svg?color=%232E86AB&height=45" alt="Portfolio" title="Portfolio" height="45" /></a>
+<a href="mailto:ishworsubedinetwork@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" title="Email" height="45" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ishwor-subedi-55613632a/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" height="45" /></a>&nbsp;&nbsp;<a href="https://x.com/ishwoorr"><img src="https://skillicons.dev/icons?i=twitter" alt="X (Twitter)" title="X (Twitter)" height="45" /></a>&nbsp;&nbsp;<a href="https://i-subedi.com.np"><img src="https://api.iconify.design/mdi/web.svg?color=%232E86AB&height=45" alt="Portfolio" title="Portfolio" height="45" /></a>
 
 </div>
 
@@ -12,7 +10,7 @@ Full stack developer, automation builder, and data analyst, all in one. Currentl
 
 ## About
 
-Full stack developer, automation builder, and data analyst, all in one. Currently engaged as a Full Stack Developer, with a background in data analysis using Python, SQL, and Power BI that's still part of how I build today. Open to full stack development, automation, and data or business analysis opportunities.
+Full stack developer, automation builder, and data analyst, all in one. Currently engaged as a Full Stack Developer, building products, automation, and the analytics layer on top of them, with a background in data analysis using Python, SQL, and Power BI that's still part of how I build today. Open to full stack development, automation, and data or business analysis opportunities.
 
 <table>
 <tr>
@@ -92,6 +90,25 @@ The Doers is a podcast and expert consultation platform connecting people in Nep
 </td>
 <td width="50%" valign="top">
 
+### [Ask Doers](https://ask.doers.global)
+
+<div align="center">
+<a href="https://ask.doers.global">
+  <img src="askdoer.png" width="380" alt="Ask Doers screenshot" />
+</a>
+</div>
+
+Ask Doers is an AI chat search for the Doers Podcast. Ask a question in plain language and it answers from the podcast's own episodes, linking every answer to the exact moment in the episode where it was said, so the source is always one click away.
+
+**My role:** the AI search and answer pipeline, from episode ingestion to timestamped, source-linked responses.
+
+<img src="https://skillicons.dev/icons?i=nextjs,python,fastapi,postgres" alt="Ask Doers tech" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/openai-icon.svg?height=32" alt="OpenAI" title="OpenAI" height="32" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [ViewFinders Studio](https://viewfinders.studio)
 
 <div align="center">
@@ -105,6 +122,23 @@ Viewfinders is a strategic content and media production studio based in Kathmand
 **My role:** backend, frontend, and visual design, all built by me.
 
 <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs" alt="ViewFinders Studio tech" />
+
+</td>
+<td width="50%" valign="top">
+
+### [Abheri Brow & Skin Studio](https://abheri.studio)
+
+<div align="center">
+<a href="https://abheri.studio">
+  <img src="abehri.png" width="380" alt="Abheri Studio screenshot" />
+</a>
+</div>
+
+Abheri is a private brow and skin studio in Redondo Beach, California, offering threading, facials, waxing, lash and brow treatments, and henna. The site presents the studio's services and one-client-at-a-time experience, with online booking, location, and reviews wired in.
+
+**My role:** design and development of the website, from layout to booking integration.
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vercel" alt="Abheri Studio tech" />
 
 </td>
 </tr>
@@ -151,7 +185,6 @@ Alongside the public projects above, I build AI agents and automation systems fo
 
 Got a problem worth solving, not just a feature to ship? That's exactly where I work: the product, the automation behind it, and the dashboard that proves it worked.
 
-[**Email me**](mailto:ishworsubedinetwork@gmail.com) &nbsp;•&nbsp; [**LinkedIn**](https://www.linkedin.com/in/ishwor-subedi-55613632a/)
+[**Email me**](mailto:ishworsubedinetwork@gmail.com) &nbsp;•&nbsp; [**LinkedIn**](https://www.linkedin.com/in/ishwor-subedi-55613632a/) &nbsp;•&nbsp; [**X (Twitter)**](https://x.com/ishwoorr)
 
 </div>
- 
