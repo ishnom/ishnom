@@ -94,7 +94,7 @@ The Doers is a podcast and expert consultation platform connecting people in Nep
 
 <div align="center">
 <a href="https://ask.doers.global">
-  <img src="askdoer.png" width="380" alt="Ask Doers screenshot" />
+  <img src="askdoers.png" width="380" alt="Ask Doers screenshot" />
 </a>
 </div>
 
@@ -130,7 +130,7 @@ Viewfinders is a strategic content and media production studio based in Kathmand
 
 <div align="center">
 <a href="https://abheri.studio">
-  <img src="abehri.png" width="380" alt="Abheri Studio screenshot" />
+  <img src="abheri.png" width="380" alt="Abheri Studio screenshot" />
 </a>
 </div>
 
